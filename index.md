@@ -22,9 +22,9 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 > **🎯 Scope & Rigor:** We strictly exclude "confabulations," marketing fluff, or made-up buzzwords that lack real currency in standard AI terminology. This dictionary focuses exclusively on validated, widely recognized concepts with established technical definitions.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Terms-233-blue?style=for-the-badge" alt="233 Terms">
+  <img src="https://img.shields.io/badge/Terms-233-blue?style=for-the-badge" alt="234 Terms">
   <img src="https://img.shields.io/badge/Categories-9-green?style=for-the-badge" alt="9 Categories">
-  <img src="https://img.shields.io/badge/Updated-August_2026-orange?style=for-the-badge" alt="Updated August 2026">
+  <img src="https://img.shields.io/badge/Updated-December_2026-orange?style=for-the-badge" alt="Updated December 2026">
   <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="MIT License">
 </p>
 
@@ -216,7 +216,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 </details>
 
 <details>
-<summary><strong><a href="./categories/enterprise-ai/" style="text-decoration: none !important; color: inherit !important;">🏢 Enterprise AI &amp; Agents</a></strong> — 16 terms · AI infrastructure, governance, and autonomous agent management</summary>
+<summary><strong><a href="./categories/enterprise-ai/" style="text-decoration: none !important; color: inherit !important;">🏢 Enterprise AI &amp; Agents</a></strong> — 17 terms · AI infrastructure, governance, and autonomous agent management</summary>
 
 <a href="./terms/agent/">Agent</a> · 
 <a href="./terms/agentic-ai/">Agentic AI</a> · 
@@ -225,6 +225,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 <a href="./terms/compliance/">Compliance</a> · 
 <a href="./terms/conversational-ai/">Conversational AI</a> · 
 <a href="./terms/copilot/">Copilot</a> · 
+<a href="./terms/deception-technology/">Deception Technology</a> · 
 <a href="./terms/mlops/">MLOps / LLMOps</a> · 
 <a href="./terms/model-monitoring/">Model Monitoring / Drift Detection</a> · 
 <a href="./terms/open-source/">Open Source</a> · 
@@ -299,13 +300,14 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 </details>
 
 <details>
-<summary><strong><a href="./categories/ai-security/" style="text-decoration: none !important; color: inherit !important;">🔒 AI Security &amp; Adversarial ML</a></strong> — 15 terms · AI security vulnerabilities, adversarial attacks, and red teaming methodologies</summary>
+<summary><strong><a href="./categories/ai-security/" style="text-decoration: none !important; color: inherit !important;">🔒 AI Security &amp; Adversarial ML</a></strong> — 16 terms · AI security vulnerabilities, adversarial attacks, and red teaming methodologies</summary>
 
 <a href="./terms/adversarial-machine-learning/">Adversarial Machine Learning</a> · 
 <a href="./terms/ascii-smuggling/">ASCII Smuggling</a> · 
 <a href="./terms/autonomous-ai-agents/">Autonomous AI Agents</a> · 
 <a href="./terms/chatinject/">ChatInject</a> · 
 <a href="./terms/dan-jailbreak/">DAN (Do Anything Now) Jailbreak</a> · 
+<a href="./terms/deception-technology/">Deception Technology</a> · 
 <a href="./terms/deep-prompt-injection/">Deep Prompt Injection</a> · 
 <a href="./terms/framing-injection/">Framing Injection</a> · 
 <a href="./terms/indirect-prompt-injection/">Indirect Prompt Injection</a> · 
