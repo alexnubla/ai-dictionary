@@ -16,6 +16,10 @@ A cybersecurity architecture that eliminates implicit trust by requiring continu
 ## The Simple Version
 A security model that assumes no one and nothing inside or outside the network is trustworthy by default, so every single access request must be verified and re-verified before being allowed.
 
+## Visual Workflow
+
+![Zero Trust Architecture Workflow](../assets/diagrams/zero-trust-workflow.png)
+
 ## Detailed Explanation
 Zero Trust represents a fundamental shift from traditional perimeter-based security ("castle-and-moat") to an identity-centric, assume-breach architecture. In legacy models, once an attacker breached the outer firewall, they had unrestricted lateral movement across internal networks. Zero Trust operates on three core principles: (1) **Verify Explicitly:** Authenticate and authorize based on all available data points including user identity, device health, location, and behavioral anomalies; (2) **Use Least Privilege Access:** Limit user access with Just-In-Time (JIT) and Just-Enough-Access (JEA) policies; and (3) **Assume Breach:** Minimize blast radius through micro-segmentation, ensuring that if one workload is compromised, attackers cannot pivot to adjacent systems. For AI-native environments, Zero Trust is non-negotiable because autonomous agents operate at machine speed and will exploit any standing privilege or unsegmented network path within minutes.
 
