@@ -56,6 +56,7 @@ In a 2025 Sysdig-documented attack, an autonomous AI agent gained initial access
 
 ## Related Terms
 - [Agent](../agent/)
+- [Deception Technology](../deception-technology/)
 - [LLM Hijacking](../llm-hijacking/)
 - [Tool Use / Function Calling](../tool-use/)
 - [UEBA](../ueba/)
