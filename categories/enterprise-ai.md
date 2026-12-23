@@ -30,6 +30,7 @@ Enterprise AI & Agents encompasses:
 | [Compliance](/ai-dictionary/terms/compliance/) | The practice of ensuring AI systems adhere to legal regulations, industry standards, and organizational policies. |
 | [Conversational AI](/ai-dictionary/terms/conversational-ai/) | AI systems designed to engage in natural, multi-turn dialogues with humans through text or voice. |
 | [Copilot](/ai-dictionary/terms/copilot/) | An AI system that works alongside a human as an intelligent assistant, augmenting capabilities while the human remains in control. |
+| [Deception Technology](/ai-dictionary/terms/deception-technology/) | A cybersecurity strategy that deploys dynamic honeypots, canary tokens, and fake infrastructure to lure autonomous AI attackers into wasting compute cycles on non-existent targets, triggering immediate automated containment. |
 | [MLOps / LLMOps](/ai-dictionary/terms/mlops/) | Practices and tools that combine ML, DevOps, and Data Engineering to reliably deploy, monitor, and maintain AI models in production. |
 | [Model Monitoring / Drift Detection](/ai-dictionary/terms/model-monitoring/) | Continuous tracking of AI model performance to detect degradation caused by changes in data distributions or input-output relationships. |
 | [Open Source](/ai-dictionary/terms/open-source/) | A development model where the source code, and often the training data and methodology, of a software or AI system is made freely available for anyone to view, modify, and distribute. |
