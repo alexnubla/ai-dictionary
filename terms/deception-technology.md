@@ -16,6 +16,10 @@ A cybersecurity strategy that deploys dynamic honeypots, canary tokens, and fake
 ## The Simple Version
 Setting digital traps and fake bait throughout your network so that when an AI attacker tries to break in, it gets distracted by fake data and triggers an alarm instead of finding real systems.
 
+## Visual Workflow
+
+![Deception Technology Active Defense Workflow](../assets/diagrams/deception-technology.png)
+
 ## Detailed Explanation
 Deception Technology, also known as Active Defense, operates on the principle that autonomous AI agents are highly efficient but literal—they follow the path of least resistance and cannot distinguish between real and fake resources without interacting with them. By deploying dynamic honeypots (fake databases, API endpoints, admin panels), canary tokens (fake credentials scattered across directories), and decoy cloud assets (e.g., S3 buckets named `ai-model-staging` or `rag-data-prod`), organizations create a high-fidelity illusion of valuable targets. When an AI agent interacts with these decoys—such as using a fake credential or querying a fake database—it immediately triggers automated playbooks via SOAR platforms to isolate the session, revoke credentials, and alert security teams. This not only wastes the attacker's compute budget but also provides early warning of active intrusion attempts.
 
