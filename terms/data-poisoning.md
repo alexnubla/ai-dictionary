@@ -16,6 +16,10 @@ A cyberattack where an adversary intentionally manipulates training or fine-tuni
 ## The Simple Version
 Tricking an AI during its learning phase by feeding it fake or malicious examples so it learns wrong patterns or secret behaviors that only show up later.
 
+## Visual Workflow
+
+![Data Poisoning Attack Lifecycle](../assets/diagrams/data-poisoning-workflow.png)
+
 ## Detailed Explanation
 Data poisoning targets the foundation of AI systems: their training data. Unlike adversarial attacks at inference time, poisoning occurs before deployment and can persist indefinitely. There are two primary forms: (1) **Indiscriminate Poisoning**, which degrades overall model accuracy by injecting noisy or mislabeled samples; and (2) **Targeted (Backdoor/Trojan) Attacks**, where the model behaves normally on standard inputs but produces a specific malicious output when encountering a secret trigger (e.g., a pixel pattern, phrase, or code snippet). Because the backdoor is embedded in the weights during training, traditional runtime defenses like input filtering often fail to detect it. Detection requires auditing training data provenance, monitoring for anomalous loss curves, and performing activation analysis to identify neurons associated with trigger patterns.
 
