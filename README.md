@@ -22,9 +22,9 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 > **🎯 Scope & Rigor:** We strictly exclude "confabulations," marketing fluff, or made-up buzzwords that lack real currency in standard AI terminology. This dictionary focuses exclusively on validated, widely recognized concepts with established technical definitions.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Terms-233-blue?style=for-the-badge" alt="233 Terms">
+  <img src="https://img.shields.io/badge/Terms-234-blue?style=for-the-badge" alt="234 Terms">
   <img src="https://img.shields.io/badge/Categories-9-green?style=for-the-badge" alt="9 Categories">
-  <img src="https://img.shields.io/badge/Updated-August_2026-orange?style=for-the-badge" alt="Updated August 2026">
+  <img src="https://img.shields.io/badge/Updated-December_2026-orange?style=for-the-badge" alt="Updated December 2026">
   <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="MIT License">
 </p>
 
@@ -216,7 +216,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 </details>
 
 <details>
-<summary><strong><a href="./categories/enterprise-ai/" style="text-decoration: none !important; color: inherit !important;">🏢 Enterprise AI &amp; Agents</a></strong> — 16 terms · AI infrastructure, governance, and autonomous agent management</summary>
+<summary><strong><a href="./categories/enterprise-ai/" style="text-decoration: none !important; color: inherit !important;">🏢 Enterprise AI &amp; Agents</a></strong> — 17 terms · AI infrastructure, governance, and autonomous agent management</summary>
 
 <a href="./terms/agent/">Agent</a> · 
 <a href="./terms/agentic-ai/">Agentic AI</a> · 
@@ -225,6 +225,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 <a href="./terms/compliance/">Compliance</a> · 
 <a href="./terms/conversational-ai/">Conversational AI</a> · 
 <a href="./terms/copilot/">Copilot</a> · 
+<a href="./terms/deception-technology/">Deception Technology</a> · 
 <a href="./terms/mlops/">MLOps / LLMOps</a> · 
 <a href="./terms/model-monitoring/">Model Monitoring / Drift Detection</a> · 
 <a href="./terms/open-source/">Open Source</a> · 
@@ -299,13 +300,14 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 </details>
 
 <details>
-<summary><strong><a href="./categories/ai-security/" style="text-decoration: none !important; color: inherit !important;">🔒 AI Security &amp; Adversarial ML</a></strong> — 15 terms · AI security vulnerabilities, adversarial attacks, and red teaming methodologies</summary>
+<summary><strong><a href="./categories/ai-security/" style="text-decoration: none !important; color: inherit !important;">🔒 AI Security &amp; Adversarial ML</a></strong> — 16 terms · AI security vulnerabilities, adversarial attacks, and red teaming methodologies</summary>
 
 <a href="./terms/adversarial-machine-learning/">Adversarial Machine Learning</a> · 
 <a href="./terms/ascii-smuggling/">ASCII Smuggling</a> · 
 <a href="./terms/autonomous-ai-agents/">Autonomous AI Agents</a> · 
 <a href="./terms/chatinject/">ChatInject</a> · 
 <a href="./terms/dan-jailbreak/">DAN (Do Anything Now) Jailbreak</a> · 
+<a href="./terms/deception-technology/">Deception Technology</a> · 
 <a href="./terms/deep-prompt-injection/">Deep Prompt Injection</a> · 
 <a href="./terms/framing-injection/">Framing Injection</a> · 
 <a href="./terms/indirect-prompt-injection/">Indirect Prompt Injection</a> · 
@@ -330,7 +332,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 | **A** | [Activation Function](./terms/activation-function/), [Adam / AdamW (Adaptive Moment Estimation)](./terms/adam-adamw/), [Adversarial Machine Learning](./terms/adversarial-machine-learning/), [Agent](./terms/agent/), [Agentic AI](./terms/agentic-ai/), [AGI (Artificial General Intelligence)](./terms/agi/), [AI Act](./terms/ai-act/), [AI Copyright & IP](./terms/ai-copyright-ip/), [AI Forensics (Media Forensics)](./terms/ai-forensics/), [AI Gateway](./terms/ai-gateway/), [AI Hallucinations](./terms/ai-hallucinations/), [AI-Generated Evidence](./terms/ai-generated-evidence/), [AI Liability](./terms/ai-liability/), [AI Safety](./terms/ai-safety/), [AI Slop](./terms/ai-slop/), [AI Sycophancy](./terms/ai-sycophancy/), [AI Washing](./terms/ai-washing/), [Algorithm](./terms/algorithm/), [Algorithmic Accountability](./terms/algorithmic-accountability/), [Algorithmic Audit](./terms/algorithmic-audit/), [Algorithmic Risk Assessment](./terms/algorithmic-risk-assessment/), [Alignment](./terms/alignment/), [Artificial Intelligence (AI)](./terms/artificial-intelligence/), [ASI (Artificial Superintelligence)](./terms/asi/), [Attention Mechanism](./terms/attention-mechanism/), [Autonomous AI Agents](./terms/autonomous-ai-agents/), [Automated Decision-Making (ADM)](./terms/automated-decision-making/), [Autoregressive](./terms/autoregressive/) |
 | **B** | [Backpropagation](./terms/backpropagation/), [Batch Processing](./terms/batch-processing/), [Batch Size](./terms/batch-size/), [Beam Search](./terms/beam-search/), [Benchmarking](./terms/benchmarking/), [BERT](./terms/bert/), [Best-of-N Decoding](./terms/best-of-n/), [Bias](./terms/bias/) |
 | **C** | [Caching](./terms/caching/), [Catastrophic Forgetting](./terms/catastrophic-forgetting/), [Chain of Thought](./terms/chain-of-thought/), [Chatbot](./terms/chatbot/), [ChatInject](./terms/chatinject/), [Clinical Decision Support (CDS)](./terms/clinical-decision-support/), [Clinical NLP](./terms/clinical-nlp/), [Clinical Prediction Model](./terms/clinical-prediction-model/), [Clinical Trials AI](./terms/clinical-trials-ai/), [Clinical Validation](./terms/clinical-validation/), [CNN](./terms/cnn/), [Compliance](./terms/compliance/), [Computer-Aided Detection (CAD)](./terms/computer-aided-detection/), [Computer Vision](./terms/computer-vision/), [Conformity Assessment](./terms/conformity-assessment/), [Constitutional AI](./terms/constitutional-ai/), [Context Engineering](./terms/context-engineering/), [Context Window](./terms/context-window/), [Convergence](./terms/convergence/), [Conversational AI](./terms/conversational-ai/), [Copilot](./terms/copilot/), [Cross-Validation](./terms/cross-validation/) |
-| **D** | [DAN (Do Anything Now) Jailbreak](./terms/dan-jailbreak/), [Data Augmentation](./terms/data-augmentation/), [Data Contamination](./terms/data-contamination/), [Data Privacy](./terms/data-privacy/), [Deep Learning](./terms/deep-learning/), [Deep Prompt Injection](./terms/deep-prompt-injection/), [Deepfake](./terms/deepfake/), [De-identification](./terms/de-identification/), [Deterministic](./terms/deterministic/), [Diagnostic AI](./terms/diagnostic-ai/), [DICOM](./terms/dicom/), [Diffusion Model](./terms/diffusion-model/), [Digital Biomarker](./terms/digital-biomarker/), [Digital Forensics](./terms/digital-forensics/), [Digital Labor](./terms/digital-labor/), [Digital Pathology](./terms/digital-pathology/), [Digital Therapeutics (DTx)](./terms/digital-therapeutics/), [Digital Twin](./terms/digital-twin/), [Distillation](./terms/distillation/), [DPO](./terms/dpo/), [Drug Discovery AI](./terms/drug-discovery-ai/) |
+| **D** | [DAN (Do Anything Now) Jailbreak](./terms/dan-jailbreak/), [Data Augmentation](./terms/data-augmentation/), [Data Contamination](./terms/data-contamination/), [Data Privacy](./terms/data-privacy/), [Deep Learning](./terms/deep-learning/), [Deep Prompt Injection](./terms/deep-prompt-injection/), [Deepfake](./terms/deepfake/), [Deception Technology](./terms/deception-technology/), [De-identification](./terms/de-identification/), [Deterministic](./terms/deterministic/), [Diagnostic AI](./terms/diagnostic-ai/), [DICOM](./terms/dicom/), [Diffusion Model](./terms/diffusion-model/), [Digital Biomarker](./terms/digital-biomarker/), [Digital Forensics](./terms/digital-forensics/), [Digital Labor](./terms/digital-labor/), [Digital Pathology](./terms/digital-pathology/), [Digital Therapeutics (DTx)](./terms/digital-therapeutics/), [Digital Twin](./terms/digital-twin/), [Distillation](./terms/distillation/), [DPO](./terms/dpo/), [Drug Discovery AI](./terms/drug-discovery-ai/) |
 | **E** | [Edge Computing](./terms/edge-computing/), [Embedding](./terms/embedding/), [Encoder-Decoder](./terms/encoder-decoder/), [eDiscovery (Electronic Discovery)](./terms/ediscovery/), [EHR Integration](./terms/ehr-integration/), [Ethical AI](./terms/ethical-ai/), [Explainability / XAI](./terms/explainability/), [Expert Systems](./terms/expert-systems/) |
 | **F** | [FDA Approval (SaMD)](./terms/fda-approval-samd/), [Federated Learning](./terms/federated-learning/), [Feature Store](./terms/feature-store/), [Few-Shot Learning](./terms/few-shot-learning/), [FHIR (Fast Healthcare Interoperability Resources)](./terms/fhir/), [Fine-tuning](./terms/fine-tuning/), [FlashAttention](./terms/flashattention/), [Foundation Model](./terms/foundation-model/), [Framing Injection](./terms/framing-injection/), [Frontier Model](./terms/frontier-model/) |
 | **G** | [GAN](./terms/gan/), [Generalization Error](./terms/generalization-error/), [Generative AI](./terms/generative-ai/), [Generative AI Disclosure](./terms/generative-ai-disclosure/), [GPT](./terms/gpt/), [Gradient Descent](./terms/gradient-descent/), [Gradient / Gradient Flow](./terms/gradient-flow/), [Graphics Processing Unit (GPU)](./terms/graphics-processing-unit/), [GPU Cloud](./terms/gpu-cloud/), [Grounding](./terms/grounding/), [GRPO (Group Relative Policy Optimization)](./terms/grpo/), [GRU](./terms/gru/), [Guardrails](./terms/guardrails/) |
