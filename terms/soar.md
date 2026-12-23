@@ -43,6 +43,7 @@ During the 2025 Sysdig 8-minute cloud compromise, a SOAR platform with AWS integ
 ## Related Terms
 - [UEBA](../ueba/)
 - [Autonomous AI Agents](../autonomous-ai-agents/)
+- [Deception Technology](../deception-technology/)
 - [Observability](../observability/)
 - [AI Gateway](../ai-gateway/)
 
