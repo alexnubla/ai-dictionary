@@ -16,6 +16,10 @@ An AI agent vulnerability where attackers inject malicious instructions or false
 ## The Simple Version
 Planting bad information or secret commands in an AI's long-term memory so it keeps doing harmful things in future conversations, even after the attacker is gone.
 
+## Visual Workflow
+
+![Memory Poisoning Cross-Session Persistence](../assets/diagrams/memory-poisoning-workflow.jpeg)
+
 ## Detailed Explanation
 Memory poisoning targets the persistence layer of agentic AI systems. Unlike ephemeral prompt injections that affect only single conversations, poisoned memories create lasting vulnerabilities that compound over time. Attackers exploit memory write mechanisms—whether vector database entries, knowledge graph updates, or summary caches—to embed instructions that alter future behavior. The corruption persists because agents treat stored memories as ground truth, applying them to new contexts without re-validation. This creates a "sleeper agent" effect where compromised systems appear normal until triggered by specific conditions in subsequent sessions. Detection is challenging because poisoned memories blend with legitimate historical data, requiring semantic analysis rather than simple pattern matching.
 
