@@ -22,7 +22,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 > **🎯 Scope & Rigor:** We strictly exclude "confabulations," marketing fluff, or made-up buzzwords that lack real currency in standard AI terminology. This dictionary focuses exclusively on validated, widely recognized concepts with established technical definitions.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Terms-234-blue?style=for-the-badge" alt="234 Terms">
+  <img src="https://img.shields.io/badge/Terms-235-blue?style=for-the-badge" alt="235 Terms">
   <img src="https://img.shields.io/badge/Categories-9-green?style=for-the-badge" alt="9 Categories">
   <img src="https://img.shields.io/badge/Updated-December_2026-orange?style=for-the-badge" alt="Updated December 2026">
   <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="MIT License">
@@ -216,7 +216,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 </details>
 
 <details>
-<summary><strong><a href="./categories/enterprise-ai/" style="text-decoration: none !important; color: inherit !important;">🏢 Enterprise AI &amp; Agents</a></strong> — 17 terms · AI infrastructure, governance, and autonomous agent management</summary>
+<summary><strong><a href="./categories/enterprise-ai/" style="text-decoration: none !important; color: inherit !important;">🏢 Enterprise AI &amp; Agents</a></strong> — 18 terms · AI infrastructure, governance, and autonomous agent management</summary>
 
 <a href="./terms/agent/">Agent</a> · 
 <a href="./terms/agentic-ai/">Agentic AI</a> · 
@@ -234,7 +234,8 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 <a href="./terms/shadow-ai/">Shadow AI</a> · 
 <a href="./terms/soar/">SOAR (Security Orchestration, Automation, and Response)</a> · 
 <a href="./terms/tool-use/">Tool Use / Function Calling</a> · 
-<a href="./terms/vibe-coding/">Vibe Coding</a>
+<a href="./terms/vibe-coding/">Vibe Coding</a> · 
+<a href="./terms/zero-trust/">Zero Trust</a>
 
 </details>
 
@@ -317,7 +318,8 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 <a href="./terms/prompt-obfuscation/">Prompt Obfuscation (Encoding &amp; Transliteration)</a> · 
 <a href="./terms/tap-tree-of-attacks/">TAP (Tree of Attacks with Pruning)</a> · 
 <a href="./terms/token-breaking/">Token Breaking</a> · 
-<a href="./terms/ueba/">UEBA (User and Entity Behavior Analytics)</a>
+<a href="./terms/ueba/">UEBA (User and Entity Behavior Analytics)</a> · 
+<a href="./terms/zero-trust/">Zero Trust</a>
 
 </details>
 
@@ -354,7 +356,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 | **W** | [Wearable AI](./terms/wearable-ai/), [Weights](./terms/weights/) |
 | **X** | [XGBoost](./terms/xgboost/) |
 | **Y** | [YOLO](./terms/yolo/) |
-| **Z** | [Zero-Shot Learning](./terms/zero-shot-learning/) |
+| **Z** | [Zero-Shot Learning](./terms/zero-shot-learning/), [Zero Trust](./terms/zero-trust/) |
 
 </div>
 
