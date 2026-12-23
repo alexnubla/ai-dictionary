@@ -40,6 +40,7 @@ Enterprise AI & Agents encompasses:
 | [SOAR (Security Orchestration, Automation, and Response)](/ai-dictionary/terms/soar/) | A security technology stack that combines threat management, incident response, and security automation into a unified platform for machine-speed response. |
 | [Tool Use / Function Calling](/ai-dictionary/terms/tool-use/) | The capability of language models to generate structured calls to external functions, APIs, or tools, forming the basis of agentic behavior. |
 | [Vibe Coding](/ai-dictionary/terms/vibe-coding/) | A software development approach where developers describe what they want in natural language and let AI generate the implementation. |
+| [Zero Trust](/ai-dictionary/terms/zero-trust/) | A cybersecurity architecture that eliminates implicit trust by requiring continuous verification of every user, device, and workload before granting access to any resource. |
 
 ## Why Enterprise AI & Agents Matters
 
