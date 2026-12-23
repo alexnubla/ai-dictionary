@@ -46,6 +46,7 @@ In the 2025 Sysdig 8-minute cloud compromise, UEBA would have detected multiple 
 
 ## Related Terms
 - [Autonomous AI Agents](../autonomous-ai-agents/)
+- [Deception Technology](../deception-technology/)
 - [SOAR](../soar/)
 - [Observability](../observability/)
 - [AI Gateway](../ai-gateway/)
