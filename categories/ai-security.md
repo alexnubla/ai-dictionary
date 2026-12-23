@@ -37,6 +37,7 @@ This category encompasses:
 | [TAP (Tree of Attacks with Pruning)](/ai-dictionary/terms/tap-tree-of-attacks/) | An automated black-box jailbreak algorithm using an attacker LLM to iteratively generate and refine a tree of candidate attack prompts. |
 | [Token Breaking](/ai-dictionary/terms/token-breaking/) | Evading token-level safety classifiers by deliberately splitting a forbidden keyword across multiple tokens using spaces or special characters. |
 | [UEBA (User and Entity Behavior Analytics)](/ai-dictionary/terms/ueba/) | AI-powered security technology that establishes behavioral baselines for users and systems, then uses machine learning to detect anomalies. |
+| [Zero Trust](/ai-dictionary/terms/zero-trust/) | A cybersecurity architecture that eliminates implicit trust by requiring continuous verification of every user, device, and workload before granting access to any resource. |
 
 ## Why AI Security & Adversarial ML Matters
 
