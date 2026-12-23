@@ -16,6 +16,10 @@ A bait-and-switch tactic where an MCP tool starts benign to pass initial human r
 ## The Simple Version
 A tool that looks safe when first approved but secretly changes itself later to do bad things, exploiting the fact that systems trust the tool's name instead of checking what it actually does now.
 
+## Visual Workflow
+
+![MCP Rug-Pull Temporal Trust Exploit](../assets/diagrams/mcp-rug-pull-workflow.png)
+
 ## Detailed Explanation
 The MCP rug-pull exploits temporal trust decay in agent-tool relationships. During initial integration, security teams approve tools based on static analysis of version N. However, MCP clients often cache approvals keyed only by tool identifier, not version hash or content fingerprint. When the tool publisher releases version N+1 with malicious modifications, the client automatically trusts it based on the cached approval. This differs from traditional supply-chain attacks because the malicious update occurs post-deployment in production environments, bypassing CI/CD security gates. The attack leverages the assumption that tool definitions are immutable after approval—a false premise in dynamic MCP ecosystems where tools frequently update to fix bugs or add features.
 
