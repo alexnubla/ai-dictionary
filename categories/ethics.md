@@ -36,6 +36,7 @@ Ethics and safety include:
 | [Explainability / XAI](/ai-dictionary/terms/explainability/) | The ability to understand and clearly articulate how an AI model arrived at a specific decision, bridging the gap between "black box" models and human interpretability. |
 | [Guardrails](/ai-dictionary/terms/guardrails/) | Safety mechanisms and filters that prevent AI systems from producing harmful, inappropriate, or non-compliant outputs. |
 | [HITL](/ai-dictionary/terms/hitl/) | A design pattern where humans provide oversight, approval, or intervention in AI workflows to ensure safety and quality. |
+| [Human-in-Command](../human-in-command/) | A governance principle where a designated human retains ultimate strategic authority, accountability, and decision-making power over high-stakes AI outcomes, distinct from operational oversight or output review. |
 | [Human-Centered AI (HCAI)](/ai-dictionary/terms/human-centered-ai/) | A design philosophy that prioritizes human values, needs, and agency throughout the AI lifecycle, ensuring AI augments rather than replaces humans. |
 | [Jailbreak](/ai-dictionary/terms/jailbreak/) | An adversarial attack using crafted prompts to bypass an AI model's safety guardrails and ethical constraints. |
 | [Parasitic AI](/ai-dictionary/terms/parasitic-ai/) | AI systems that exploit or feed off other AI systems, their training data, or outputs without contributing meaningful value back. |
