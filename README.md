@@ -22,7 +22,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 > **🎯 Scope & Rigor:** We strictly exclude "confabulations," marketing fluff, or made-up buzzwords that lack real currency in standard AI terminology. This dictionary focuses exclusively on validated, widely recognized concepts with established technical definitions.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Terms-241-blue?style=for-the-badge" alt="241 Terms">
+  <img src="https://img.shields.io/badge/Terms-242-blue?style=for-the-badge" alt="242 Terms">
   <img src="https://img.shields.io/badge/Categories-9-green?style=for-the-badge" alt="9 Categories">
   <img src="https://img.shields.io/badge/Updated-December_2026-orange?style=for-the-badge" alt="Updated December 2026">
   <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="MIT License">
@@ -192,7 +192,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 </details>
 
 <details>
-<summary><strong><a href="./categories/ethics/" style="text-decoration: none !important; color: inherit !important;">🛡️ Ethics &amp; Safety</a></strong> — 19 terms · Responsible AI and risk mitigation</summary>
+<summary><strong><a href="./categories/ethics/" style="text-decoration: none !important; color: inherit !important;">🛡️ Ethics &amp; Safety</a></strong> — 20 terms · Responsible AI and risk mitigation</summary>
 
 <a href="./terms/ai-safety/">AI Safety</a> · 
 <a href="./terms/ai-slop/">AI Slop</a> · 
@@ -207,6 +207,7 @@ Built for **everyone** — from complete beginners to seasoned practitioners.
 <a href="./terms/explainability/">Explainability / XAI</a> · 
 <a href="./terms/guardrails/">Guardrails</a> · 
 <a href="./terms/hitl/">HITL</a> · 
+<a href="./terms/human-in-command/">Human-in-Command</a> · 
 <a href="./terms/human-centered-ai/">Human-Centered AI (HCAI)</a> · 
 <a href="./terms/jailbreak/">Jailbreak</a> · 
 <a href="./terms/parasitic-ai/">Parasitic AI</a> · 
