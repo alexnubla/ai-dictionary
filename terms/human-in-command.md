@@ -43,7 +43,7 @@ During the 2025 Meta AI support bot exploit that compromised 20,225 Instagram ac
 -   [Human-in-the-Loop (HITL)](../hitl/)
 -   [Responsible AI](../responsible-ai/)
 -   [Alignment](../alignment/)
--   [AI Governance](../ai-governance/)
+
 
 ## Sources & Further Reading
 -   **EU AI Act:** [Article 14 - Human Oversight](https://artificialintelligenceact.eu/article/14/)
